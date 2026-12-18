@@ -1,5 +1,7 @@
 # 🐍 Python 小白起飞教程（零基础友好）
 
+> 🔗 在线访问：https://idavailable.github.io/python-tutorial/
+
 面向小小白的 Python 入门学习包，包含「图文教程 + 闯关游戏」两部分，全部为单个 HTML 文件，下载后浏览器直接打开即可，无需联网、无需安装任何东西。
 
 ## 📚 内容
